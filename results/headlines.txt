@@ -1,0 +1,12 @@
+Drop to 1/4, Bitcoin 2016 median block-time recovery: 56.24 days (IQR 54.53 days to 56.78 days; 0 of 30 censored).
+Drop to 1/4, BCH cw-144 median block-time recovery: 2.63 days (IQR 2.49 days to 2.71 days; 0 of 30 censored).
+Drop to 1/4, BCH ASERT median block-time recovery: 8.72 days (IQR 8.11 days to 9.20 days; 0 of 30 censored).
+Rise to 4×, Bitcoin 2016 median block-time recovery: 4.35 days (IQR 4.24 days to 4.38 days; 0 of 30 censored).
+Rise to 4×, BCH cw-144 median block-time recovery: 0.93 days (IQR 0.92 days to 0.95 days; 0 of 30 censored).
+Rise to 4×, BCH ASERT median block-time recovery: 4.37 days (IQR 3.93 days to 4.65 days; 0 of 30 censored).
+Square wave, 4-day period, Bitcoin 2016 normalized block-time gap: 1.227 (IQR 1.166 to 1.323).
+Square wave, 4-day period, BCH cw-144 normalized block-time gap: 0.845 (IQR 0.803 to 0.893).
+Square wave, 4-day period, BCH ASERT normalized block-time gap: 1.177 (IQR 1.146 to 1.231).
+Square wave, 16-day period, Bitcoin 2016 normalized block-time gap: 1.717 (IQR 1.524 to 1.916).
+Square wave, 16-day period, BCH cw-144 normalized block-time gap: 0.141 (IQR 0.137 to 0.150).
+Square wave, 16-day period, BCH ASERT normalized block-time gap: 0.694 (IQR 0.684 to 0.703).

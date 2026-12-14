@@ -1,0 +1,2322 @@
+{
+  "seed": 20261214,
+  "n_reps": 30,
+  "tau": 600.0,
+  "epsilon": 0.2,
+  "rolling": 144,
+  "sustain": 36,
+  "settle_blocks": 144,
+  "shock_time": 4838400.0,
+  "numpy": "2.5.5",
+  "summary": [
+    {
+      "scenario": "constant",
+      "kind": "constant",
+      "rule": "bitcoin",
+      "n_reps": 30,
+      "horizon_seconds": 2419200.0,
+      "h_before": 1.0,
+      "h_after": 1.0,
+      "mean_interval": {
+        "mean": 603.6618217110031,
+        "se": 1.5064350153906616,
+        "median": 602.9366829718617,
+        "q25": 597.727599709768,
+        "q75": 609.008828547146,
+        "n": 30
+      },
+      "rel_bias": {
+        "mean": 0.006103036185005117,
+        "se": 0.0025107250256511063,
+        "median": 0.004894471619769414,
+        "q25": -0.0037873338170532622,
+        "q75": 0.01501471424524331,
+        "n": 30
+      },
+      "rolling_rms": {
+        "mean": 0.08345961371177639,
+        "se": 0.001812497791142771,
+        "median": 0.08552726102758981,
+        "q25": 0.0759024416886976,
+        "q75": 0.09023961288539671,
+        "n": 30
+      },
+      "rolling_rms_tail": {
+        "mean": 0.08558584432294755,
+        "se": 0.002134576953842573,
+        "median": 0.08358194808101752,
+        "q25": 0.07785811566792741,
+        "q75": 0.09158320645034737,
+        "n": 30
+      },
+      "recovery_seconds": {
+        "mean": null,
+        "se": null,
+        "median": null,
+        "q25": null,
+        "q75": null,
+        "n": 0
+      },
+      "recovery_censored": 0,
+      "recovery_applicable": 0,
+      "settle_seconds": {
+        "mean": null,
+        "se": null,
+        "median": null,
+        "q25": null,
+        "q75": null,
+        "n": 0
+      },
+      "settle_censored": 0,
+      "settle_applicable": 0,
+      "overshoot": {
+        "mean": null,
+        "se": null,
+        "median": null,
+        "q25": null,
+        "q75": null,
+        "n": 0
+      },
+      "difficulty_cv": {
+        "mean": 0.010445555287605457,
+        "se": 0.0016018485396546954,
+        "median": 0.009685687756851689,
+        "q25": 0.004216154392359974,
+        "q75": 0.013269498984445141,
+        "n": 30
+      },
+      "tracking_rmse": {
+        "mean": null,
+        "se": null,
+        "median": null,
+        "q25": null,
+        "q75": null,
+        "n": 0
+      },
+      "state_gap": {
+        "mean": null,
+        "se": null,
+        "median": null,
+        "q25": null,
+        "q75": null,
+        "n": 0
+      },
+      "state_gap_norm": {
+        "mean": null,
+        "se": null,
+        "median": null,
+        "q25": null,
+        "q75": null,
+        "n": 0
+      },
+      "mean_interval_high": {
+        "mean": null,
+        "se": null,
+        "median": null,
+        "q25": null,
+        "q75": null,
+        "n": 0
+      },
+      "mean_interval_low": {
+        "mean": null,
+        "se": null,
+        "median": null,
+        "q25": null,
+        "q75": null,
+        "n": 0
+      },
+      "mean_difficulty_high": {
+        "mean": null,
+        "se": null,
+        "median": null,
+        "q25": null,
+        "q75": null,
+        "n": 0
+      },
+      "mean_difficulty_low": {
+        "mean": null,
+        "se": null,
+        "median": null,
+        "q25": null,
+        "q75": null,
+        "n": 0
+      },
+      "clamp_events": {
+        "mean": 0.0,
+        "se": 0.0,
+        "median": 0.0,
+        "q25": 0.0,
+        "q75": 0.0,
+        "n": 30
+      },
+      "n_blocks": {
+        "mean": 4007.6,
+        "se": 9.94751745151904,
+        "median": 4011.0,
+        "q25": 3972.5,
+        "q75": 4047.5,
+        "n": 30
+      }
+    },
+    {
+      "scenario": "constant",
+      "kind": "constant",
+      "rule": "cw144",
+      "n_reps": 30,
+      "horizon_seconds": 2419200.0,
+      "h_before": 1.0,
+      "h_after": 1.0,
+      "mean_interval": {
+        "mean": 602.3161407627176,
+        "se": 0.3019900912870191,
+        "median": 601.9746937059476,
+        "q25": 601.2717749422225,
+        "q75": 603.749294122733,
+        "n": 30
+      },
+      "rel_bias": {
+        "mean": 0.003860234604529385,
+        "se": 0.0005033168188116973,
+        "median": 0.0032911561765792685,
+        "q25": 0.002119624903704098,
+        "q75": 0.006248823537888359,
+        "n": 30
+      },
+      "rolling_rms": {
+        "mean": 0.06920154645100215,
+        "se": 0.0011433424111233538,
+        "median": 0.06871215764821274,
+        "q25": 0.06488461370746207,
+        "q75": 0.07419984952336497,
+        "n": 30
+      },
+      "rolling_rms_tail": {
+        "mean": 0.07081522372109962,
+        "se": 0.0016031708479765084,
+        "median": 0.07066836847328331,
+        "q25": 0.0666714939009283,
+        "q75": 0.07530068711156998,
+        "n": 30
+      },
+      "recovery_seconds": {
+        "mean": null,
+        "se": null,
+        "median": null,
+        "q25": null,
+        "q75": null,
+        "n": 0
+      },
+      "recovery_censored": 0,
+      "recovery_applicable": 0,
+      "settle_seconds": {
+        "mean": null,
+        "se": null,
+        "median": null,
+        "q25": null,
+        "q75": null,
+        "n": 0
+      },
+      "settle_censored": 0,
+      "settle_applicable": 0,
+      "overshoot": {
+        "mean": null,
+        "se": null,
+        "median": null,
+        "q25": null,
+        "q75": null,
+        "n": 0
+      },
+      "difficulty_cv": {
+        "mean": 0.082414769721306,
+        "se": 0.0015630929169003192,
+        "median": 0.08097243099218147,
+        "q25": 0.07909707283230094,
+        "q75": 0.08514471081058687,
+        "n": 30
+      },
+      "tracking_rmse": {
+        "mean": null,
+        "se": null,
+        "median": null,
+        "q25": null,
+        "q75": null,
+        "n": 0
+      },
+      "state_gap": {
+        "mean": null,
+        "se": null,
+        "median": null,
+        "q25": null,
+        "q75": null,
+        "n": 0
+      },
+      "state_gap_norm": {
+        "mean": null,
+        "se": null,
+        "median": null,
+        "q25": null,
+        "q75": null,
+        "n": 0
+      },
+      "mean_interval_high": {
+        "mean": null,
+        "se": null,
+        "median": null,
+        "q25": null,
+        "q75": null,
+        "n": 0
+      },
+      "mean_interval_low": {
+        "mean": null,
+        "se": null,
+        "median": null,
+        "q25": null,
+        "q75": null,
+        "n": 0
+      },
+      "mean_difficulty_high": {
+        "mean": null,
+        "se": null,
+        "median": null,
+        "q25": null,
+        "q75": null,
+        "n": 0
+      },
+      "mean_difficulty_low": {
+        "mean": null,
+        "se": null,
+        "median": null,
+        "q25": null,
+        "q75": null,
+        "n": 0
+      },
+      "clamp_events": {
+        "mean": 0.0,
+        "se": 0.0,
+        "median": 0.0,
+        "q25": 0.0,
+        "q75": 0.0,
+        "n": 30
+      },
+      "n_blocks": {
+        "mean": 4016.633333333333,
+        "se": 1.9962512760391966,
+        "median": 4018.5,
+        "q25": 4007.0,
+        "q75": 4023.75,
+        "n": 30
+      }
+    },
+    {
+      "scenario": "constant",
+      "kind": "constant",
+      "rule": "asert",
+      "n_reps": 30,
+      "horizon_seconds": 2419200.0,
+      "h_before": 1.0,
+      "h_after": 1.0,
+      "mean_interval": {
+        "mean": 600.1847952310767,
+        "se": 0.5272014337980849,
+        "median": 600.5215598987894,
+        "q25": 598.2153020022621,
+        "q75": 601.7038880694458,
+        "n": 30
+      },
+      "rel_bias": {
+        "mean": 0.0003079920517946218,
+        "se": 0.0008786690563301455,
+        "median": 0.0008692664979823572,
+        "q25": -0.002974496662896592,
+        "q75": 0.0028398134490764115,
+        "n": 30
+      },
+      "rolling_rms": {
+        "mean": 0.07638680810668824,
+        "se": 0.0014413198486582842,
+        "median": 0.07594363424661794,
+        "q25": 0.07160349174712075,
+        "q75": 0.08109002387274629,
+        "n": 30
+      },
+      "rolling_rms_tail": {
+        "mean": 0.07896303184137692,
+        "se": 0.0025752852373414777,
+        "median": 0.07937996276568626,
+        "q25": 0.071957806237443,
+        "q75": 0.08724928638241777,
+        "n": 30
+      },
+      "recovery_seconds": {
+        "mean": null,
+        "se": null,
+        "median": null,
+        "q25": null,
+        "q75": null,
+        "n": 0
+      },
+      "recovery_censored": 0,
+      "recovery_applicable": 0,
+      "settle_seconds": {
+        "mean": null,
+        "se": null,
+        "median": null,
+        "q25": null,
+        "q75": null,
+        "n": 0
+      },
+      "settle_censored": 0,
+      "settle_applicable": 0,
+      "overshoot": {
+        "mean": null,
+        "se": null,
+        "median": null,
+        "q25": null,
+        "q75": null,
+        "n": 0
+      },
+      "difficulty_cv": {
+        "mean": 0.03021983846348812,
+        "se": 0.001080090370469883,
+        "median": 0.028890605078834557,
+        "q25": 0.02602615912300011,
+        "q75": 0.03464761152884691,
+        "n": 30
+      },
+      "tracking_rmse": {
+        "mean": null,
+        "se": null,
+        "median": null,
+        "q25": null,
+        "q75": null,
+        "n": 0
+      },
+      "state_gap": {
+        "mean": null,
+        "se": null,
+        "median": null,
+        "q25": null,
+        "q75": null,
+        "n": 0
+      },
+      "state_gap_norm": {
+        "mean": null,
+        "se": null,
+        "median": null,
+        "q25": null,
+        "q75": null,
+        "n": 0
+      },
+      "mean_interval_high": {
+        "mean": null,
+        "se": null,
+        "median": null,
+        "q25": null,
+        "q75": null,
+        "n": 0
+      },
+      "mean_interval_low": {
+        "mean": null,
+        "se": null,
+        "median": null,
+        "q25": null,
+        "q75": null,
+        "n": 0
+      },
+      "mean_difficulty_high": {
+        "mean": null,
+        "se": null,
+        "median": null,
+        "q25": null,
+        "q75": null,
+        "n": 0
+      },
+      "mean_difficulty_low": {
+        "mean": null,
+        "se": null,
+        "median": null,
+        "q25": null,
+        "q75": null,
+        "n": 0
+      },
+      "clamp_events": {
+        "mean": 0.0,
+        "se": 0.0,
+        "median": 0.0,
+        "q25": 0.0,
+        "q75": 0.0,
+        "n": 30
+      },
+      "n_blocks": {
+        "mean": 4030.6666666666665,
+        "se": 3.5549328956705084,
+        "median": 4029.0,
+        "q25": 4021.0,
+        "q75": 4043.5,
+        "n": 30
+      }
+    },
+    {
+      "scenario": "drop",
+      "kind": "step",
+      "rule": "bitcoin",
+      "n_reps": 30,
+      "horizon_seconds": 7257600.0,
+      "h_before": 1.0,
+      "h_after": 0.25,
+      "mean_interval": {
+        "mean": 1177.0782151660685,
+        "se": 12.479003624489483,
+        "median": 1177.8047700486018,
+        "q25": 1131.7990754256396,
+        "q75": 1214.620302948255,
+        "n": 30
+      },
+      "rel_bias": {
+        "mean": 0.9617970252767807,
+        "se": 0.02079833937414914,
+        "median": 0.9630079500810029,
+        "q25": 0.8863317923760659,
+        "q75": 1.0243671715804252,
+        "n": 30
+      },
+      "rolling_rms": {
+        "mean": 1.6580653790384745,
+        "se": 0.0284719702902967,
+        "median": 1.6770676027321216,
+        "q25": 1.544646672507936,
+        "q75": 1.761761761111616,
+        "n": 30
+      },
+      "rolling_rms_tail": {
+        "mean": 0.08631981534245167,
+        "se": 0.0026011139968517543,
+        "median": 0.08355322110327601,
+        "q25": 0.0747825540699952,
+        "q75": 0.09807425542717224,
+        "n": 30
+      },
+      "recovery_seconds": {
+        "mean": 4825164.467469618,
+        "se": 30822.566127231457,
+        "median": 4858943.596014524,
+        "q25": 4711451.088780325,
+        "q75": 4906068.835105758,
+        "n": 30
+      },
+      "recovery_censored": 0,
+      "recovery_applicable": 30,
+      "settle_seconds": {
+        "mean": 4743909.241506856,
+        "se": 30586.894557700885,
+        "median": 4775054.088027698,
+        "q25": 4622062.875294562,
+        "q75": 4829196.993483419,
+        "n": 30
+      },
+      "settle_censored": 0,
+      "settle_applicable": 30,
+      "overshoot": {
+        "mean": 0.014910038682308694,
+        "se": 0.0021780132275482835,
+        "median": 0.012862590144888497,
+        "q25": 0.00494843676065107,
+        "q75": 0.022305434141985908,
+        "n": 30
+      },
+      "difficulty_cv": {
+        "mean": 0.47404079262585347,
+        "se": 0.0018875505053492837,
+        "median": 0.47597085029269603,
+        "q25": 0.46853074454323035,
+        "q75": 0.4810343516634262,
+        "n": 30
+      },
+      "tracking_rmse": {
+        "mean": null,
+        "se": null,
+        "median": null,
+        "q25": null,
+        "q75": null,
+        "n": 0
+      },
+      "state_gap": {
+        "mean": null,
+        "se": null,
+        "median": null,
+        "q25": null,
+        "q75": null,
+        "n": 0
+      },
+      "state_gap_norm": {
+        "mean": null,
+        "se": null,
+        "median": null,
+        "q25": null,
+        "q75": null,
+        "n": 0
+      },
+      "mean_interval_high": {
+        "mean": null,
+        "se": null,
+        "median": null,
+        "q25": null,
+        "q75": null,
+        "n": 0
+      },
+      "mean_interval_low": {
+        "mean": null,
+        "se": null,
+        "median": null,
+        "q25": null,
+        "q75": null,
+        "n": 0
+      },
+      "mean_difficulty_high": {
+        "mean": null,
+        "se": null,
+        "median": null,
+        "q25": null,
+        "q75": null,
+        "n": 0
+      },
+      "mean_difficulty_low": {
+        "mean": null,
+        "se": null,
+        "median": null,
+        "q25": null,
+        "q75": null,
+        "n": 0
+      },
+      "clamp_events": {
+        "mean": 0.3,
+        "se": 0.08509629433967632,
+        "median": 0.0,
+        "q25": 0.0,
+        "q75": 1.0,
+        "n": 30
+      },
+      "n_blocks": {
+        "mean": 6185.966666666666,
+        "se": 64.59989116629623,
+        "median": 6162.5,
+        "q25": 5976.0,
+        "q75": 6412.25,
+        "n": 30
+      }
+    },
+    {
+      "scenario": "drop",
+      "kind": "step",
+      "rule": "cw144",
+      "n_reps": 30,
+      "horizon_seconds": 7257600.0,
+      "h_before": 1.0,
+      "h_after": 0.25,
+      "mean_interval": {
+        "mean": 609.8039362417396,
+        "se": 0.19931980074646422,
+        "median": 609.5214293378751,
+        "q25": 609.2956459673819,
+        "q75": 610.0394299375359,
+        "n": 30
+      },
+      "rel_bias": {
+        "mean": 0.016339893736232517,
+        "se": 0.0003321996679107739,
+        "median": 0.01586904889645846,
+        "q25": 0.015492743278969934,
+        "q75": 0.01673238322922649,
+        "n": 30
+      },
+      "rolling_rms": {
+        "mean": 0.0850162385152367,
+        "se": 0.0009138093263857841,
+        "median": 0.08386378828473835,
+        "q25": 0.08222439785107896,
+        "q75": 0.08708480964229312,
+        "n": 30
+      },
+      "rolling_rms_tail": {
+        "mean": 0.06579895225909406,
+        "se": 0.0023136557749464156,
+        "median": 0.06443953943715361,
+        "q25": 0.05718780701535647,
+        "q75": 0.07485837389236646,
+        "n": 30
+      },
+      "recovery_seconds": {
+        "mean": 225815.43145474102,
+        "se": 2704.2072625965084,
+        "median": 227231.55352586787,
+        "q25": 214945.60771882837,
+        "q75": 234234.4855830036,
+        "n": 30
+      },
+      "recovery_censored": 0,
+      "recovery_applicable": 30,
+      "settle_seconds": {
+        "mean": 171776.13608142902,
+        "se": 3677.373691561081,
+        "median": 167908.69696166273,
+        "q25": 160835.17579533882,
+        "q75": 177650.00402294938,
+        "n": 30
+      },
+      "settle_censored": 0,
+      "settle_applicable": 30,
+      "overshoot": {
+        "mean": 0.22613708022063828,
+        "se": 0.005504463454843892,
+        "median": 0.2252345631940164,
+        "q25": 0.20578362786236432,
+        "q75": 0.24108358899790933,
+        "n": 30
+      },
+      "difficulty_cv": {
+        "mean": 0.24947565260554788,
+        "se": 0.00544520394803294,
+        "median": 0.2521193057928961,
+        "q25": 0.2259971580756146,
+        "q75": 0.2692169308798282,
+        "n": 30
+      },
+      "tracking_rmse": {
+        "mean": null,
+        "se": null,
+        "median": null,
+        "q25": null,
+        "q75": null,
+        "n": 0
+      },
+      "state_gap": {
+        "mean": null,
+        "se": null,
+        "median": null,
+        "q25": null,
+        "q75": null,
+        "n": 0
+      },
+      "state_gap_norm": {
+        "mean": null,
+        "se": null,
+        "median": null,
+        "q25": null,
+        "q75": null,
+        "n": 0
+      },
+      "mean_interval_high": {
+        "mean": null,
+        "se": null,
+        "median": null,
+        "q25": null,
+        "q75": null,
+        "n": 0
+      },
+      "mean_interval_low": {
+        "mean": null,
+        "se": null,
+        "median": null,
+        "q25": null,
+        "q75": null,
+        "n": 0
+      },
+      "mean_difficulty_high": {
+        "mean": null,
+        "se": null,
+        "median": null,
+        "q25": null,
+        "q75": null,
+        "n": 0
+      },
+      "mean_difficulty_low": {
+        "mean": null,
+        "se": null,
+        "median": null,
+        "q25": null,
+        "q75": null,
+        "n": 0
+      },
+      "clamp_events": {
+        "mean": 32.2,
+        "se": 6.459849469795237,
+        "median": 16.5,
+        "q25": 0.0,
+        "q75": 62.0,
+        "n": 30
+      },
+      "n_blocks": {
+        "mean": 11901.866666666667,
+        "se": 3.8660720906317407,
+        "median": 11907.0,
+        "q25": 11897.75,
+        "q75": 11912.0,
+        "n": 30
+      }
+    },
+    {
+      "scenario": "drop",
+      "kind": "step",
+      "rule": "asert",
+      "n_reps": 30,
+      "horizon_seconds": 7257600.0,
+      "h_before": 1.0,
+      "h_after": 0.25,
+      "mean_interval": {
+        "mean": 630.3445969498006,
+        "se": 0.1745913161636061,
+        "median": 630.298901766962,
+        "q25": 629.6204014433953,
+        "q75": 631.1146772683903,
+        "n": 30
+      },
+      "rel_bias": {
+        "mean": 0.05057432824966778,
+        "se": 0.0002909855269393454,
+        "median": 0.05049816961160325,
+        "q25": 0.049367335738992046,
+        "q75": 0.05185779544731728,
+        "n": 30
+      },
+      "rolling_rms": {
+        "mean": 0.186044769968614,
+        "se": 0.0012002029844202283,
+        "median": 0.18645316706180443,
+        "q25": 0.18280633617088626,
+        "q75": 0.18907311151394282,
+        "n": 30
+      },
+      "rolling_rms_tail": {
+        "mean": 0.07684928363445383,
+        "se": 0.0020021439728065494,
+        "median": 0.07717305906255861,
+        "q25": 0.06911515535664305,
+        "q75": 0.08440287704846991,
+        "n": 30
+      },
+      "recovery_seconds": {
+        "mean": 747749.4562928433,
+        "se": 14081.346806608457,
+        "median": 753340.8388835802,
+        "q25": 700764.6282069343,
+        "q75": 795275.2338946392,
+        "n": 30
+      },
+      "recovery_censored": 0,
+      "recovery_applicable": 30,
+      "settle_seconds": {
+        "mean": 684254.5774544744,
+        "se": 12078.991924026786,
+        "median": 675616.625374299,
+        "q25": 650078.0978286995,
+        "q75": 706363.0613021208,
+        "n": 30
+      },
+      "settle_censored": 0,
+      "settle_applicable": 30,
+      "overshoot": {
+        "mean": 0.08731862752419926,
+        "se": 0.002188677896618563,
+        "median": 0.08906953233830667,
+        "q25": 0.07953930225392775,
+        "q75": 0.09319704120877018,
+        "n": 30
+      },
+      "difficulty_cv": {
+        "mean": 0.349824318814178,
+        "se": 0.002167551357668334,
+        "median": 0.3497340241643272,
+        "q25": 0.3403683803334405,
+        "q75": 0.356876172527234,
+        "n": 30
+      },
+      "tracking_rmse": {
+        "mean": null,
+        "se": null,
+        "median": null,
+        "q25": null,
+        "q75": null,
+        "n": 0
+      },
+      "state_gap": {
+        "mean": null,
+        "se": null,
+        "median": null,
+        "q25": null,
+        "q75": null,
+        "n": 0
+      },
+      "state_gap_norm": {
+        "mean": null,
+        "se": null,
+        "median": null,
+        "q25": null,
+        "q75": null,
+        "n": 0
+      },
+      "mean_interval_high": {
+        "mean": null,
+        "se": null,
+        "median": null,
+        "q25": null,
+        "q75": null,
+        "n": 0
+      },
+      "mean_interval_low": {
+        "mean": null,
+        "se": null,
+        "median": null,
+        "q25": null,
+        "q75": null,
+        "n": 0
+      },
+      "mean_difficulty_high": {
+        "mean": null,
+        "se": null,
+        "median": null,
+        "q25": null,
+        "q75": null,
+        "n": 0
+      },
+      "mean_difficulty_low": {
+        "mean": null,
+        "se": null,
+        "median": null,
+        "q25": null,
+        "q75": null,
+        "n": 0
+      },
+      "clamp_events": {
+        "mean": 0.0,
+        "se": 0.0,
+        "median": 0.0,
+        "q25": 0.0,
+        "q75": 0.0,
+        "n": 30
+      },
+      "n_blocks": {
+        "mean": 11513.433333333332,
+        "se": 3.204767760457446,
+        "median": 11514.0,
+        "q25": 11499.75,
+        "q75": 11527.0,
+        "n": 30
+      }
+    },
+    {
+      "scenario": "rise",
+      "kind": "step",
+      "rule": "bitcoin",
+      "n_reps": 30,
+      "horizon_seconds": 3628800.0,
+      "h_before": 1.0,
+      "h_after": 4.0,
+      "mean_interval": {
+        "mean": 477.1806127264214,
+        "se": 0.5210399105122644,
+        "median": 477.1564468185468,
+        "q25": 474.86540784538846,
+        "q75": 479.0251311301665,
+        "n": 30
+      },
+      "rel_bias": {
+        "mean": -0.20469897878929771,
+        "se": 0.0008683998508537753,
+        "median": -0.20473925530242204,
+        "q25": -0.20855765359101927,
+        "q75": -0.20162478144972254,
+        "n": 30
+      },
+      "rolling_rms": {
+        "mean": 0.3883850391351609,
+        "se": 0.0007886961271121441,
+        "median": 0.3889280113661139,
+        "q25": 0.3853080494125443,
+        "q75": 0.3921552154083656,
+        "n": 30
+      },
+      "rolling_rms_tail": {
+        "mean": 0.08235039485647447,
+        "se": 0.0024923913085548853,
+        "median": 0.08105383129366739,
+        "q25": 0.07489124748366621,
+        "q75": 0.0913388231549274,
+        "n": 30
+      },
+      "recovery_seconds": {
+        "mean": 375659.43685175956,
+        "se": 2334.2003278340444,
+        "median": 375573.81794430455,
+        "q25": 366616.61233240715,
+        "q75": 378363.02381516574,
+        "n": 30
+      },
+      "recovery_censored": 0,
+      "recovery_applicable": 30,
+      "settle_seconds": {
+        "mean": 307772.608243259,
+        "se": 1441.7003867855342,
+        "median": 310753.81336697517,
+        "q25": 301511.5793243386,
+        "q75": 313657.66392540955,
+        "n": 30
+      },
+      "settle_censored": 0,
+      "settle_applicable": 30,
+      "overshoot": {
+        "mean": 0.016686033554678865,
+        "se": 0.002405733870193001,
+        "median": 0.015094756338981608,
+        "q25": 0.005074623272738277,
+        "q75": 0.026493842394455458,
+        "n": 30
+      },
+      "difficulty_cv": {
+        "mean": 0.22331034427901486,
+        "se": 0.0006062587754237741,
+        "median": 0.22388053441067468,
+        "q25": 0.22068620682846357,
+        "q75": 0.22566999031911708,
+        "n": 30
+      },
+      "tracking_rmse": {
+        "mean": null,
+        "se": null,
+        "median": null,
+        "q25": null,
+        "q75": null,
+        "n": 0
+      },
+      "state_gap": {
+        "mean": null,
+        "se": null,
+        "median": null,
+        "q25": null,
+        "q75": null,
+        "n": 0
+      },
+      "state_gap_norm": {
+        "mean": null,
+        "se": null,
+        "median": null,
+        "q25": null,
+        "q75": null,
+        "n": 0
+      },
+      "mean_interval_high": {
+        "mean": null,
+        "se": null,
+        "median": null,
+        "q25": null,
+        "q75": null,
+        "n": 0
+      },
+      "mean_interval_low": {
+        "mean": null,
+        "se": null,
+        "median": null,
+        "q25": null,
+        "q75": null,
+        "n": 0
+      },
+      "mean_difficulty_high": {
+        "mean": null,
+        "se": null,
+        "median": null,
+        "q25": null,
+        "q75": null,
+        "n": 0
+      },
+      "mean_difficulty_low": {
+        "mean": null,
+        "se": null,
+        "median": null,
+        "q25": null,
+        "q75": null,
+        "n": 0
+      },
+      "clamp_events": {
+        "mean": 0.3,
+        "se": 0.08509629433967632,
+        "median": 0.0,
+        "q25": 0.0,
+        "q75": 1.0,
+        "n": 30
+      },
+      "n_blocks": {
+        "mean": 7604.866666666667,
+        "se": 8.29744917641856,
+        "median": 7605.0,
+        "q25": 7576.5,
+        "q75": 7641.5,
+        "n": 30
+      }
+    },
+    {
+      "scenario": "rise",
+      "kind": "step",
+      "rule": "cw144",
+      "n_reps": 30,
+      "horizon_seconds": 3628800.0,
+      "h_before": 1.0,
+      "h_after": 4.0,
+      "mean_interval": {
+        "mean": 594.5731058381344,
+        "se": 0.2094939641989219,
+        "median": 594.8934876699209,
+        "q25": 593.6620624732608,
+        "q75": 595.0338340015225,
+        "n": 30
+      },
+      "rel_bias": {
+        "mean": -0.009044823603109297,
+        "se": 0.0003491566069982031,
+        "median": -0.008510853883465175,
+        "q25": -0.010563229211231984,
+        "q75": -0.008276943330795872,
+        "n": 30
+      },
+      "rolling_rms": {
+        "mean": 0.08002721149125322,
+        "se": 0.0008829888494568314,
+        "median": 0.08040807245935236,
+        "q25": 0.07771724911551994,
+        "q75": 0.08324569568138515,
+        "n": 30
+      },
+      "rolling_rms_tail": {
+        "mean": 0.0688063259261441,
+        "se": 0.0017100146114735887,
+        "median": 0.06867225344871869,
+        "q25": 0.0620910343652625,
+        "q75": 0.07332874640481765,
+        "n": 30
+      },
+      "recovery_seconds": {
+        "mean": 81480.05688841597,
+        "se": 629.5790928371538,
+        "median": 80720.20716991974,
+        "q25": 79763.7960305172,
+        "q75": 82417.64116724045,
+        "n": 30
+      },
+      "recovery_censored": 0,
+      "recovery_applicable": 30,
+      "settle_seconds": {
+        "mean": 45208.90167899619,
+        "se": 4670.83178606172,
+        "median": 34768.8064203891,
+        "q25": 32031.019857761683,
+        "q75": 42189.674953984795,
+        "n": 30
+      },
+      "settle_censored": 0,
+      "settle_applicable": 30,
+      "overshoot": {
+        "mean": 0.29050213661522356,
+        "se": 0.009375748515457057,
+        "median": 0.2896331566838031,
+        "q25": 0.2525799838120828,
+        "q75": 0.3244599699012612,
+        "n": 30
+      },
+      "difficulty_cv": {
+        "mean": 0.09893742832082916,
+        "se": 0.001168369251753515,
+        "median": 0.0989817832282219,
+        "q25": 0.0950476001277428,
+        "q75": 0.10216683360266177,
+        "n": 30
+      },
+      "tracking_rmse": {
+        "mean": null,
+        "se": null,
+        "median": null,
+        "q25": null,
+        "q75": null,
+        "n": 0
+      },
+      "state_gap": {
+        "mean": null,
+        "se": null,
+        "median": null,
+        "q25": null,
+        "q75": null,
+        "n": 0
+      },
+      "state_gap_norm": {
+        "mean": null,
+        "se": null,
+        "median": null,
+        "q25": null,
+        "q75": null,
+        "n": 0
+      },
+      "mean_interval_high": {
+        "mean": null,
+        "se": null,
+        "median": null,
+        "q25": null,
+        "q75": null,
+        "n": 0
+      },
+      "mean_interval_low": {
+        "mean": null,
+        "se": null,
+        "median": null,
+        "q25": null,
+        "q75": null,
+        "n": 0
+      },
+      "mean_difficulty_high": {
+        "mean": null,
+        "se": null,
+        "median": null,
+        "q25": null,
+        "q75": null,
+        "n": 0
+      },
+      "mean_difficulty_low": {
+        "mean": null,
+        "se": null,
+        "median": null,
+        "q25": null,
+        "q75": null,
+        "n": 0
+      },
+      "clamp_events": {
+        "mean": 28.066666666666666,
+        "se": 3.109471379597567,
+        "median": 26.5,
+        "q25": 14.5,
+        "q75": 38.25,
+        "n": 30
+      },
+      "n_blocks": {
+        "mean": 6103.333333333333,
+        "se": 2.173155623508053,
+        "median": 6101.0,
+        "q25": 6097.25,
+        "q75": 6112.75,
+        "n": 30
+      }
+    },
+    {
+      "scenario": "rise",
+      "kind": "step",
+      "rule": "asert",
+      "n_reps": 30,
+      "horizon_seconds": 3628800.0,
+      "h_before": 1.0,
+      "h_after": 4.0,
+      "mean_interval": {
+        "mean": 547.7729001738409,
+        "se": 0.28270373509117425,
+        "median": 547.8900213038871,
+        "q25": 546.2716831451916,
+        "q75": 548.7439938400889,
+        "n": 30
+      },
+      "rel_bias": {
+        "mean": -0.08704516637693177,
+        "se": 0.0004711728918186228,
+        "median": -0.0868499644935215,
+        "q25": -0.08954719475801412,
+        "q75": -0.08542667693318523,
+        "n": 30
+      },
+      "rolling_rms": {
+        "mean": 0.20047526222449485,
+        "se": 0.0011100367441382421,
+        "median": 0.20082393294434914,
+        "q25": 0.1949727278534609,
+        "q75": 0.20406346876894602,
+        "n": 30
+      },
+      "rolling_rms_tail": {
+        "mean": 0.077701620984225,
+        "se": 0.0018852909264264986,
+        "median": 0.07671325160359416,
+        "q25": 0.07012845626988558,
+        "q75": 0.0826634492507102,
+        "n": 30
+      },
+      "recovery_seconds": {
+        "mean": 370799.52494429133,
+        "se": 9217.886862445792,
+        "median": 377552.8951631966,
+        "q25": 339684.72773715295,
+        "q75": 402021.4498184244,
+        "n": 30
+      },
+      "recovery_censored": 0,
+      "recovery_applicable": 30,
+      "settle_seconds": {
+        "mean": 336816.3220430259,
+        "se": 6260.142603421676,
+        "median": 335697.339706033,
+        "q25": 313806.60710774944,
+        "q75": 352886.0312098274,
+        "n": 30
+      },
+      "settle_censored": 0,
+      "settle_applicable": 30,
+      "overshoot": {
+        "mean": 0.08291156351698925,
+        "se": 0.004735902287653197,
+        "median": 0.07835817797272215,
+        "q25": 0.06125915044900815,
+        "q75": 0.10289724763445524,
+        "n": 30
+      },
+      "difficulty_cv": {
+        "mean": 0.14117181384121746,
+        "se": 0.0009139368516696746,
+        "median": 0.14130790426617465,
+        "q25": 0.13778299859805862,
+        "q75": 0.144346963231822,
+        "n": 30
+      },
+      "tracking_rmse": {
+        "mean": null,
+        "se": null,
+        "median": null,
+        "q25": null,
+        "q75": null,
+        "n": 0
+      },
+      "state_gap": {
+        "mean": null,
+        "se": null,
+        "median": null,
+        "q25": null,
+        "q75": null,
+        "n": 0
+      },
+      "state_gap_norm": {
+        "mean": null,
+        "se": null,
+        "median": null,
+        "q25": null,
+        "q75": null,
+        "n": 0
+      },
+      "mean_interval_high": {
+        "mean": null,
+        "se": null,
+        "median": null,
+        "q25": null,
+        "q75": null,
+        "n": 0
+      },
+      "mean_interval_low": {
+        "mean": null,
+        "se": null,
+        "median": null,
+        "q25": null,
+        "q75": null,
+        "n": 0
+      },
+      "mean_difficulty_high": {
+        "mean": null,
+        "se": null,
+        "median": null,
+        "q25": null,
+        "q75": null,
+        "n": 0
+      },
+      "mean_difficulty_low": {
+        "mean": null,
+        "se": null,
+        "median": null,
+        "q25": null,
+        "q75": null,
+        "n": 0
+      },
+      "clamp_events": {
+        "mean": 0.0,
+        "se": 0.0,
+        "median": 0.0,
+        "q25": 0.0,
+        "q75": 0.0,
+        "n": 30
+      },
+      "n_blocks": {
+        "mean": 6624.966666666666,
+        "se": 3.4171586413388284,
+        "median": 6624.5,
+        "q25": 6613.0,
+        "q75": 6643.0,
+        "n": 30
+      }
+    },
+    {
+      "scenario": "square4",
+      "kind": "square",
+      "rule": "bitcoin",
+      "n_reps": 30,
+      "horizon_seconds": 1036800.0,
+      "h_before": 2.0,
+      "h_after": 0.5,
+      "mean_interval": {
+        "mean": 539.7778480806869,
+        "se": 1.7244044396423994,
+        "median": 540.1437845273715,
+        "q25": 534.61910547477,
+        "q75": 545.492000654481,
+        "n": 30
+      },
+      "rel_bias": {
+        "mean": -0.10037025319885506,
+        "se": 0.0028740073994039973,
+        "median": -0.09976035912104736,
+        "q25": -0.10896815754205003,
+        "q75": -0.09084666557586515,
+        "n": 30
+      },
+      "rolling_rms": {
+        "mean": 0.5227627529087593,
+        "se": 0.0038437853054579716,
+        "median": 0.5206628281024244,
+        "q25": 0.5096896558302337,
+        "q75": 0.5357291143446948,
+        "n": 30
+      },
+      "rolling_rms_tail": {
+        "mean": 0.5227627529087593,
+        "se": 0.0038437853054579716,
+        "median": 0.5206628281024244,
+        "q25": 0.5096896558302337,
+        "q75": 0.5357291143446948,
+        "n": 30
+      },
+      "recovery_seconds": {
+        "mean": null,
+        "se": null,
+        "median": null,
+        "q25": null,
+        "q75": null,
+        "n": 0
+      },
+      "recovery_censored": 0,
+      "recovery_applicable": 0,
+      "settle_seconds": {
+        "mean": null,
+        "se": null,
+        "median": null,
+        "q25": null,
+        "q75": null,
+        "n": 0
+      },
+      "settle_censored": 0,
+      "settle_applicable": 0,
+      "overshoot": {
+        "mean": null,
+        "se": null,
+        "median": null,
+        "q25": null,
+        "q75": null,
+        "n": 0
+      },
+      "difficulty_cv": {
+        "mean": 0.16238251660854458,
+        "se": 0.002849240622909243,
+        "median": 0.16954711575722403,
+        "q25": 0.15691674304673228,
+        "q75": 0.17213701138872745,
+        "n": 30
+      },
+      "tracking_rmse": {
+        "mean": 0.7736928805999685,
+        "se": 0.0030467624481154356,
+        "median": 0.7827389561267739,
+        "q25": 0.7680082589198062,
+        "q75": 0.7852428404650248,
+        "n": 30
+      },
+      "state_gap": {
+        "mean": 1119.9999448855624,
+        "se": 15.39575788816004,
+        "median": 1104.3788282258452,
+        "q25": 1049.4764335783157,
+        "q75": 1191.0901268537339,
+        "n": 30
+      },
+      "state_gap_norm": {
+        "mean": 1.2444443832061802,
+        "se": 0.017106397653511154,
+        "median": 1.2270875869176057,
+        "q25": 1.1660849261981283,
+        "q75": 1.3234334742819265,
+        "n": 30
+      },
+      "mean_interval_high": {
+        "mean": 333.1983154485071,
+        "se": 1.1181797020446904,
+        "median": 331.5291991073278,
+        "q25": 329.22425940034077,
+        "q75": 337.8618616389308,
+        "n": 30
+      },
+      "mean_interval_low": {
+        "mean": 1453.1982603340696,
+        "se": 15.27844312611057,
+        "median": 1441.3017799628356,
+        "q25": 1378.0166824446162,
+        "q75": 1518.429315453049,
+        "n": 30
+      },
+      "mean_difficulty_high": {
+        "mean": 1.135927121739336,
+        "se": 0.004126216975056301,
+        "median": 1.1401600434588075,
+        "q25": 1.1228506261043383,
+        "q75": 1.1491685402100484,
+        "n": 30
+      },
+      "mean_difficulty_low": {
+        "mean": 1.2488181904762254,
+        "se": 0.008100217145957152,
+        "median": 1.2725960834727035,
+        "q25": 1.2319883287019122,
+        "q75": 1.2782760291505635,
+        "n": 30
+      },
+      "clamp_events": {
+        "mean": 0.0,
+        "se": 0.0,
+        "median": 0.0,
+        "q25": 0.0,
+        "q75": 0.0,
+        "n": 30
+      },
+      "n_blocks": {
+        "mean": 1921.6666666666667,
+        "se": 6.006956376087191,
+        "median": 1921.0,
+        "q25": 1900.5,
+        "q75": 1939.75,
+        "n": 30
+      }
+    },
+    {
+      "scenario": "square4",
+      "kind": "square",
+      "rule": "cw144",
+      "n_reps": 30,
+      "horizon_seconds": 1036800.0,
+      "h_before": 2.0,
+      "h_after": 0.5,
+      "mean_interval": {
+        "mean": 680.4214748346491,
+        "se": 1.3144296880957997,
+        "median": 682.0528235931681,
+        "q25": 675.749347606418,
+        "q75": 684.2791216852102,
+        "n": 30
+      },
+      "rel_bias": {
+        "mean": 0.13403579139108177,
+        "se": 0.002190716146826333,
+        "median": 0.1367547059886135,
+        "q25": 0.12624891267736338,
+        "q75": 0.14046520280868352,
+        "n": 30
+      },
+      "rolling_rms": {
+        "mean": 0.5065325227017866,
+        "se": 0.004717948274375412,
+        "median": 0.5037651268309644,
+        "q25": 0.48678867539485166,
+        "q75": 0.5248466453746619,
+        "n": 30
+      },
+      "rolling_rms_tail": {
+        "mean": 0.5065325227017866,
+        "se": 0.004717948274375412,
+        "median": 0.5037651268309644,
+        "q25": 0.48678867539485166,
+        "q75": 0.5248466453746619,
+        "n": 30
+      },
+      "recovery_seconds": {
+        "mean": null,
+        "se": null,
+        "median": null,
+        "q25": null,
+        "q75": null,
+        "n": 0
+      },
+      "recovery_censored": 0,
+      "recovery_applicable": 0,
+      "settle_seconds": {
+        "mean": null,
+        "se": null,
+        "median": null,
+        "q25": null,
+        "q75": null,
+        "n": 0
+      },
+      "settle_censored": 0,
+      "settle_applicable": 0,
+      "overshoot": {
+        "mean": null,
+        "se": null,
+        "median": null,
+        "q25": null,
+        "q75": null,
+        "n": 0
+      },
+      "difficulty_cv": {
+        "mean": 0.3625822958641801,
+        "se": 0.0023312059943693857,
+        "median": 0.3616767064634927,
+        "q25": 0.3550874974638345,
+        "q75": 0.36919696257385703,
+        "n": 30
+      },
+      "tracking_rmse": {
+        "mean": 0.6820596036927938,
+        "se": 0.005438992081814772,
+        "median": 0.6824746563920594,
+        "q25": 0.6577944586797296,
+        "q75": 0.7064378598373338,
+        "n": 30
+      },
+      "state_gap": {
+        "mean": 767.4908983699839,
+        "se": 15.372184043228955,
+        "median": 760.2201498103218,
+        "q25": 722.4742508440876,
+        "q75": 803.2888186578772,
+        "n": 30
+      },
+      "state_gap_norm": {
+        "mean": 0.8527676648555378,
+        "se": 0.017080204492476613,
+        "median": 0.8446890553448021,
+        "q25": 0.8027491676045417,
+        "q75": 0.8925431318420858,
+        "n": 30
+      },
+      "mean_interval_high": {
+        "mean": 470.0637582163947,
+        "se": 1.4398929726723302,
+        "median": 469.98673015105163,
+        "q25": 465.02019737396773,
+        "q75": 475.8472832730903,
+        "n": 30
+      },
+      "mean_interval_low": {
+        "mean": 1237.554656586379,
+        "se": 14.210057135508626,
+        "median": 1230.4334901254429,
+        "q25": 1199.6566290962485,
+        "q75": 1270.079917058364,
+        "n": 30
+      },
+      "mean_difficulty_high": {
+        "mean": 1.7887529262806692,
+        "se": 0.010837463150853112,
+        "median": 1.7820208728018618,
+        "q25": 1.7537115583042617,
+        "q75": 1.8226244960857745,
+        "n": 30
+      },
+      "mean_difficulty_low": {
+        "mean": 1.1826007102926828,
+        "se": 0.011278581042651612,
+        "median": 1.1779728102685862,
+        "q25": 1.1390985390934847,
+        "q75": 1.2346482500272855,
+        "n": 30
+      },
+      "clamp_events": {
+        "mean": 205.33333333333334,
+        "se": 13.70043487298167,
+        "median": 215.0,
+        "q25": 156.75,
+        "q75": 259.0,
+        "n": 30
+      },
+      "n_blocks": {
+        "mean": 1523.5666666666666,
+        "se": 3.025441293292119,
+        "median": 1520.5,
+        "q25": 1514.5,
+        "q75": 1534.25,
+        "n": 30
+      }
+    },
+    {
+      "scenario": "square4",
+      "kind": "square",
+      "rule": "asert",
+      "n_reps": 30,
+      "horizon_seconds": 1036800.0,
+      "h_before": 2.0,
+      "h_after": 0.5,
+      "mean_interval": {
+        "mean": 600.8474682543003,
+        "se": 1.2517736919061067,
+        "median": 600.9625790229906,
+        "q25": 594.5302855433108,
+        "q75": 605.5753840249304,
+        "n": 30
+      },
+      "rel_bias": {
+        "mean": 0.001412447090500779,
+        "se": 0.00208628948651018,
+        "median": 0.0016042983716508807,
+        "q25": -0.009116190761148696,
+        "q75": 0.00929230670821729,
+        "n": 30
+      },
+      "rolling_rms": {
+        "mean": 0.5032055665056948,
+        "se": 0.003489291448934264,
+        "median": 0.49792168785369695,
+        "q25": 0.4920251834643861,
+        "q75": 0.5178553895339173,
+        "n": 30
+      },
+      "rolling_rms_tail": {
+        "mean": 0.5032055665056948,
+        "se": 0.003489291448934264,
+        "median": 0.49792168785369695,
+        "q25": 0.4920251834643861,
+        "q75": 0.5178553895339173,
+        "n": 30
+      },
+      "recovery_seconds": {
+        "mean": null,
+        "se": null,
+        "median": null,
+        "q25": null,
+        "q75": null,
+        "n": 0
+      },
+      "recovery_censored": 0,
+      "recovery_applicable": 0,
+      "settle_seconds": {
+        "mean": null,
+        "se": null,
+        "median": null,
+        "q25": null,
+        "q75": null,
+        "n": 0
+      },
+      "settle_censored": 0,
+      "settle_applicable": 0,
+      "overshoot": {
+        "mean": null,
+        "se": null,
+        "median": null,
+        "q25": null,
+        "q75": null,
+        "n": 0
+      },
+      "difficulty_cv": {
+        "mean": 0.12006845256887792,
+        "se": 0.0008230375781336743,
+        "median": 0.12125573041654417,
+        "q25": 0.11647325312654436,
+        "q75": 0.12279301887521835,
+        "n": 30
+      },
+      "tracking_rmse": {
+        "mean": 0.71902146013625,
+        "se": 0.001910330301912587,
+        "median": 0.7192812388274437,
+        "q25": 0.7129386505170026,
+        "q75": 0.7268009321341347,
+        "n": 30
+      },
+      "state_gap": {
+        "mean": 1069.497000817668,
+        "se": 14.702038365570596,
+        "median": 1059.194519172335,
+        "q25": 1031.401338293616,
+        "q75": 1108.199669300394,
+        "n": 30
+      },
+      "state_gap_norm": {
+        "mean": 1.1883300009085203,
+        "se": 0.01633559818396733,
+        "median": 1.1768827990803723,
+        "q25": 1.1460014869929065,
+        "q75": 1.2313329658893268,
+        "n": 30
+      },
+      "mean_interval_high": {
+        "mean": 380.3542753930854,
+        "se": 1.1077821752716301,
+        "median": 380.82163809192696,
+        "q25": 375.1094800080176,
+        "q75": 384.210178803241,
+        "n": 30
+      },
+      "mean_interval_low": {
+        "mean": 1449.8512762107537,
+        "se": 14.063698901789172,
+        "median": 1442.0946578923295,
+        "q25": 1409.2123113579244,
+        "q75": 1485.3707795040687,
+        "n": 30
+      },
+      "mean_difficulty_high": {
+        "mean": 1.282694792615298,
+        "se": 0.00399811729271466,
+        "median": 1.2853550544603327,
+        "q25": 1.2700215300255848,
+        "q75": 1.296901691847995,
+        "n": 30
+      },
+      "mean_difficulty_low": {
+        "mean": 1.234626966491558,
+        "se": 0.005330184863357671,
+        "median": 1.2381689573418153,
+        "q25": 1.2212261897819294,
+        "q75": 1.25301153463484,
+        "n": 30
+      },
+      "clamp_events": {
+        "mean": 0.0,
+        "se": 0.0,
+        "median": 0.0,
+        "q25": 0.0,
+        "q75": 0.0,
+        "n": 30
+      },
+      "n_blocks": {
+        "mean": 1725.5,
+        "se": 3.628352591567643,
+        "median": 1724.0,
+        "q25": 1709.5,
+        "q75": 1743.25,
+        "n": 30
+      }
+    },
+    {
+      "scenario": "square16",
+      "kind": "square",
+      "rule": "bitcoin",
+      "n_reps": 30,
+      "horizon_seconds": 4147200.0,
+      "h_before": 2.0,
+      "h_after": 0.5,
+      "mean_interval": {
+        "mean": 740.7523919011725,
+        "se": 4.5227098234707075,
+        "median": 740.9770680096908,
+        "q25": 718.2113902222188,
+        "q75": 762.3935996106318,
+        "n": 30
+      },
+      "rel_bias": {
+        "mean": 0.23458731983528722,
+        "se": 0.007537849705784514,
+        "median": 0.2349617800161513,
+        "q25": 0.19701898370369808,
+        "q75": 0.27065599935105294,
+        "n": 30
+      },
+      "rolling_rms": {
+        "mean": 0.990680693441096,
+        "se": 0.013315368197620378,
+        "median": 0.9785850570819434,
+        "q25": 0.9293310657763659,
+        "q75": 1.053221263390158,
+        "n": 30
+      },
+      "rolling_rms_tail": {
+        "mean": 0.9974715999933977,
+        "se": 0.030464631921981268,
+        "median": 0.9865762288640089,
+        "q25": 0.8300172420284547,
+        "q75": 1.1391418989429325,
+        "n": 30
+      },
+      "recovery_seconds": {
+        "mean": null,
+        "se": null,
+        "median": null,
+        "q25": null,
+        "q75": null,
+        "n": 0
+      },
+      "recovery_censored": 0,
+      "recovery_applicable": 0,
+      "settle_seconds": {
+        "mean": null,
+        "se": null,
+        "median": null,
+        "q25": null,
+        "q75": null,
+        "n": 0
+      },
+      "settle_censored": 0,
+      "settle_applicable": 0,
+      "overshoot": {
+        "mean": null,
+        "se": null,
+        "median": null,
+        "q25": null,
+        "q75": null,
+        "n": 0
+      },
+      "difficulty_cv": {
+        "mean": 0.20400976771558596,
+        "se": 0.004874905273180444,
+        "median": 0.19333530693284554,
+        "q25": 0.1818335168250922,
+        "q75": 0.2277357420047026,
+        "n": 30
+      },
+      "tracking_rmse": {
+        "mean": 0.9065911926972563,
+        "se": 0.009844480058344124,
+        "median": 0.9135283044034683,
+        "q25": 0.8525042796091855,
+        "q75": 0.9469398155209692,
+        "n": 30
+      },
+      "state_gap": {
+        "mean": 1563.5234633887933,
+        "se": 33.935112631783866,
+        "median": 1545.4500858040783,
+        "q25": 1371.5741425121228,
+        "q75": 1724.4249643039363,
+        "n": 30
+      },
+      "state_gap_norm": {
+        "mean": 1.737248292654215,
+        "se": 0.03770568070198208,
+        "median": 1.7171667620045317,
+        "q25": 1.5239712694579142,
+        "q75": 1.9160277381154849,
+        "n": 30
+      },
+      "mean_interval_high": {
+        "mean": 454.9007325452014,
+        "se": 1.8409891756879435,
+        "median": 454.83696595267224,
+        "q25": 447.192405766614,
+        "q75": 463.66452190426764,
+        "n": 30
+      },
+      "mean_interval_low": {
+        "mean": 2018.424195933995,
+        "se": 35.39080979669683,
+        "median": 2000.492697758887,
+        "q25": 1817.1716011250464,
+        "q75": 2181.5482565536295,
+        "n": 30
+      },
+      "mean_difficulty_high": {
+        "mean": 1.617953716843502,
+        "se": 0.009175814771871803,
+        "median": 1.6278447609626177,
+        "q25": 1.5885130437940047,
+        "q75": 1.6497228787106963,
+        "n": 30
+      },
+      "mean_difficulty_low": {
+        "mean": 1.7225866399422074,
+        "se": 0.026364190043024083,
+        "median": 1.7409460280944942,
+        "q25": 1.5824289853003,
+        "q75": 1.827581846086949,
+        "n": 30
+      },
+      "clamp_events": {
+        "mean": 0.0,
+        "se": 0.0,
+        "median": 0.0,
+        "q25": 0.0,
+        "q75": 0.0,
+        "n": 30
+      },
+      "n_blocks": {
+        "mean": 5605.533333333334,
+        "se": 34.13309761053663,
+        "median": 5598.5,
+        "q25": 5443.25,
+        "q75": 5772.75,
+        "n": 30
+      }
+    },
+    {
+      "scenario": "square16",
+      "kind": "square",
+      "rule": "cw144",
+      "n_reps": 30,
+      "horizon_seconds": 4147200.0,
+      "h_before": 2.0,
+      "h_after": 0.5,
+      "mean_interval": {
+        "mean": 622.2870676476257,
+        "se": 0.3206412864756829,
+        "median": 622.0801284621388,
+        "q25": 620.8600126596268,
+        "q75": 623.2531754859765,
+        "n": 30
+      },
+      "rel_bias": {
+        "mean": 0.037145112746043076,
+        "se": 0.0005344021441261426,
+        "median": 0.0368002141035646,
+        "q25": 0.03476668776604469,
+        "q75": 0.038755292476627456,
+        "n": 30
+      },
+      "rolling_rms": {
+        "mean": 0.2616547676175005,
+        "se": 0.002319347548723751,
+        "median": 0.2613477461017316,
+        "q25": 0.25100987699274735,
+        "q75": 0.2696072832896596,
+        "n": 30
+      },
+      "rolling_rms_tail": {
+        "mean": 0.2574980453978888,
+        "se": 0.0048643766948722085,
+        "median": 0.255344421656835,
+        "q25": 0.24220075015528064,
+        "q75": 0.26637318300697477,
+        "n": 30
+      },
+      "recovery_seconds": {
+        "mean": null,
+        "se": null,
+        "median": null,
+        "q25": null,
+        "q75": null,
+        "n": 0
+      },
+      "recovery_censored": 0,
+      "recovery_applicable": 0,
+      "settle_seconds": {
+        "mean": null,
+        "se": null,
+        "median": null,
+        "q25": null,
+        "q75": null,
+        "n": 0
+      },
+      "settle_censored": 0,
+      "settle_applicable": 0,
+      "overshoot": {
+        "mean": null,
+        "se": null,
+        "median": null,
+        "q25": null,
+        "q75": null,
+        "n": 0
+      },
+      "difficulty_cv": {
+        "mean": 0.5458246995209289,
+        "se": 0.0014913758462767265,
+        "median": 0.5455717817086421,
+        "q25": 0.5399424918865228,
+        "q75": 0.5499183354756378,
+        "n": 30
+      },
+      "tracking_rmse": {
+        "mean": 0.3506289994033189,
+        "se": 0.002268630807676556,
+        "median": 0.3495350006492743,
+        "q25": 0.3424814209994275,
+        "q75": 0.3617486188330733,
+        "n": 30
+      },
+      "state_gap": {
+        "mean": 128.3285251007123,
+        "se": 1.659600326409136,
+        "median": 127.12568755681849,
+        "q25": 123.1801985428186,
+        "q75": 134.87038339013824,
+        "n": 30
+      },
+      "state_gap_norm": {
+        "mean": 0.14258725011190257,
+        "se": 0.001844000362676817,
+        "median": 0.14125076395202055,
+        "q25": 0.13686688726979845,
+        "q75": 0.14985598154459806,
+        "n": 30
+      },
+      "mean_interval_high": {
+        "mean": 564.6992849626689,
+        "se": 0.529652304212448,
+        "median": 565.1659379230802,
+        "q25": 562.628382685916,
+        "q75": 566.5922004551237,
+        "n": 30
+      },
+      "mean_interval_low": {
+        "mean": 693.0278100633813,
+        "se": 1.221494497802351,
+        "median": 692.7571786260854,
+        "q25": 688.9251293301323,
+        "q75": 697.2925364890981,
+        "n": 30
+      },
+      "mean_difficulty_high": {
+        "mean": 1.963856402560603,
+        "se": 0.0058542588174754695,
+        "median": 1.9670586453348267,
+        "q25": 1.9465713523119397,
+        "q75": 1.9879757464624401,
+        "n": 30
+      },
+      "mean_difficulty_low": {
+        "mean": 0.6816015228422582,
+        "se": 0.002846736518612705,
+        "median": 0.681206233012374,
+        "q25": 0.6703413699605805,
+        "q75": 0.6920275740408937,
+        "n": 30
+      },
+      "clamp_events": {
+        "mean": 212.43333333333334,
+        "se": 14.187551880169122,
+        "median": 192.0,
+        "q25": 153.75,
+        "q75": 272.5,
+        "n": 30
+      },
+      "n_blocks": {
+        "mean": 6664.366666666667,
+        "se": 3.445297756123915,
+        "median": 6667.0,
+        "q25": 6651.25,
+        "q75": 6679.75,
+        "n": 30
+      }
+    },
+    {
+      "scenario": "square16",
+      "kind": "square",
+      "rule": "asert",
+      "n_reps": 30,
+      "horizon_seconds": 4147200.0,
+      "h_before": 2.0,
+      "h_after": 0.5,
+      "mean_interval": {
+        "mean": 599.7601169771405,
+        "se": 0.25557594970573894,
+        "median": 599.9204687191836,
+        "q25": 599.1885159871616,
+        "q75": 600.7307238029923,
+        "n": 30
+      },
+      "rel_bias": {
+        "mean": -0.0003998050380993175,
+        "se": 0.0004259599161762305,
+        "median": -0.00013255213469393068,
+        "q25": -0.0013524733547306267,
+        "q75": 0.0012178730049871578,
+        "n": 30
+      },
+      "rolling_rms": {
+        "mean": 0.5470018177063897,
+        "se": 0.002562458065840932,
+        "median": 0.5468684309530406,
+        "q25": 0.5339897059476938,
+        "q75": 0.5571095737581183,
+        "n": 30
+      },
+      "rolling_rms_tail": {
+        "mean": 0.5550077364603486,
+        "se": 0.004417219720476734,
+        "median": 0.5580204355464727,
+        "q25": 0.5396682164654405,
+        "q75": 0.5696989240900185,
+        "n": 30
+      },
+      "recovery_seconds": {
+        "mean": null,
+        "se": null,
+        "median": null,
+        "q25": null,
+        "q75": null,
+        "n": 0
+      },
+      "recovery_censored": 0,
+      "recovery_applicable": 0,
+      "settle_seconds": {
+        "mean": null,
+        "se": null,
+        "median": null,
+        "q25": null,
+        "q75": null,
+        "n": 0
+      },
+      "settle_censored": 0,
+      "settle_applicable": 0,
+      "overshoot": {
+        "mean": null,
+        "se": null,
+        "median": null,
+        "q25": null,
+        "q75": null,
+        "n": 0
+      },
+      "difficulty_cv": {
+        "mean": 0.36432276572126104,
+        "se": 0.0010300697306522427,
+        "median": 0.3658017869499025,
+        "q25": 0.3590848590603036,
+        "q75": 0.3688454819764595,
+        "n": 30
+      },
+      "tracking_rmse": {
+        "mean": 0.5816692683903592,
+        "se": 0.0016675564060885065,
+        "median": 0.5825200698235902,
+        "q25": 0.5734152560125535,
+        "q75": 0.587674538976216,
+        "n": 30
+      },
+      "state_gap": {
+        "mean": 627.0538658904509,
+        "se": 3.213447190654348,
+        "median": 624.1577104313351,
+        "q25": 615.3264178796195,
+        "q75": 632.422860933324,
+        "n": 30
+      },
+      "state_gap_norm": {
+        "mean": 0.6967265176560563,
+        "se": 0.003570496878504829,
+        "median": 0.693508567145928,
+        "q25": 0.6836960198662438,
+        "q75": 0.7026920677036934,
+        "n": 30
+      },
+      "mean_interval_high": {
+        "mean": 420.2829880653367,
+        "se": 0.403969874486093,
+        "median": 420.56952785731255,
+        "q25": 419.362194869659,
+        "q75": 422.1179473341535,
+        "n": 30
+      },
+      "mean_interval_low": {
+        "mean": 1047.3368539557875,
+        "se": 2.8665796996675192,
+        "median": 1044.9056582913154,
+        "q25": 1037.5953008928893,
+        "q75": 1052.7543290579588,
+        "n": 30
+      },
+      "mean_difficulty_high": {
+        "mean": 1.5285426577441195,
+        "se": 0.004480194182297592,
+        "median": 1.5291779923193152,
+        "q25": 1.5109158467339001,
+        "q75": 1.5474735689227141,
+        "n": 30
+      },
+      "mean_difficulty_low": {
+        "mean": 0.9849016364613968,
+        "se": 0.0033647599139188336,
+        "median": 0.9850976882909617,
+        "q25": 0.972163251902457,
+        "q75": 0.9951936472112601,
+        "n": 30
+      },
+      "clamp_events": {
+        "mean": 0.0,
+        "se": 0.0,
+        "median": 0.0,
+        "q25": 0.0,
+        "q75": 0.0,
+        "n": 30
+      },
+      "n_blocks": {
+        "mean": 6915.033333333334,
+        "se": 3.0196609893200685,
+        "median": 6913.0,
+        "q25": 6904.25,
+        "q75": 6921.75,
+        "n": 30
+      }
+    }
+  ],
+  "analytical": [
+    {
+      "check": "bitcoin_timespan",
+      "predicted": 2418000.0,
+      "estimate": 2430162.068312303,
+      "se": 8442.39055667257,
+      "abs_error": 12162.068312303163,
+      "n": 30
+    },
+    {
+      "check": "bitcoin_difficulty",
+      "predicted": 0.5004965243296922,
+      "estimate": 0.49791990822359344,
+      "se": 0.00174081921819589,
+      "abs_error": 0.002576616106098717,
+      "n": 30
+    },
+    {
+      "check": "asert_linear_half_life_blocks",
+      "predicted": 288.0,
+      "estimate": 288.0,
+      "se": 0.0,
+      "abs_error": 0.0,
+      "n": 0
+    },
+    {
+      "check": "asert_one_step_residual",
+      "predicted": 0.0,
+      "estimate": -2.9133638070455264e-05,
+      "se": 1.6155069331539652e-05,
+      "abs_error": 2.9133638070455264e-05,
+      "n": 17970
+    },
+    {
+      "check": "asert_mean_path_rmse",
+      "predicted": 0.0,
+      "estimate": 0.011474315848979434,
+      "se": null,
+      "abs_error": 0.011474315848979434,
+      "n": 600
+    },
+    {
+      "check": "asert_skeleton_half_crossing_block",
+      "predicted": 312.0,
+      "estimate": 384.0,
+      "se": null,
+      "abs_error": 72.0,
+      "n": 30
+    },
+    {
+      "check": "asert_drop_blocks_ode",
+      "predicted": 624.938400415386,
+      "estimate": 624.0,
+      "se": 0.0,
+      "abs_error": 0.9384004153860133,
+      "n": 0
+    },
+    {
+      "check": "asert_drop_skeleton_seconds",
+      "predicted": 674597.7725867792,
+      "estimate": 674597.7725867792,
+      "se": 0.0,
+      "abs_error": 0.0,
+      "n": 624
+    },
+    {
+      "check": "cw144_first_difficulty",
+      "predicted": 0.5,
+      "estimate": 0.5,
+      "se": 0.0,
+      "abs_error": 0.0,
+      "n": 15
+    }
+  ]
+}
